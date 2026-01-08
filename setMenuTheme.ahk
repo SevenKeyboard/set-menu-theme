@@ -1,4 +1,4 @@
-﻿#Requires AutoHotkey v2.0.0+
+﻿#Requires AutoHotkey v1.1.17+
 ;==============================================================
 ; setMenuTheme — Sets the preferred app mode and refreshes menu theme styling
 ;
